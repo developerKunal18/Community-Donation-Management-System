@@ -1,0 +1,24 @@
+Features
+Add and view donations.
+Record donor name and contact details.
+Support cash and item donations.
+Track donation status: Received, Distributed, or Pending.
+Search donations by donor name or donation type.
+Update donation status.
+View total cash donations and item donation summaries.
+Store records permanently in a JSON file.
+Validate user input and handle missing data.
+
+1. Project Folder Structure:
+Community_Donation_Manager/
+│
+├── main.py
+├── donation_manager.py
+├── storage.py
+├── validators.py
+├── data/
+│   └── donations.json
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
